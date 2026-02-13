@@ -1,4 +1,5 @@
-README – JSON Server Software Re-Engineering Assignment
+**README – JSON Server Software Re-Engineering Assignment**
+
 I. Scanned Repository
 For this assignment, the open-source project 'json-server' was selected from GitHub.
 
