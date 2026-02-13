@@ -45,6 +45,7 @@
     "sort-on": "^7.0.0"
   },
   "devDependencies": {
+    "@sonar/scan": "^4.3.4",
     "@types/node": "^25.0.8",
     "concurrently": "^9.2.1",
     "get-port": "^7.1.0",
